@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!--PAGE LOADER-->
+    <div class="page-loader">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <!--BACKGROUND CIRCLES-->
+    <div class="bg-circles">
+      <div class="circle-1"></div>
+      <div class="circle-2"></div>
+      <div class="circle-3"></div>
+      <div class="circle-4"></div>
+    </div>
+
+    <!--OVERLAY START-->
+    <div class="overlay"></div>
+    <!--MAIN START-->
+    <div class="main hidden">
+      <!--HEADER SECTION-->
+      <header class="header">
+        <div class="container">
+          <div class="row flex-end">
+            <button type="button" class="nav-toggler">
+              <span></span>
+            </button>
+            <nav class="nav">
+              <div class="nav-inner">
+                <ul>
+                  <li><a href="#home" class="nav-item link-item">home</a></li>
+                  <li><a href="#about" class="nav-item link-item">about</a></li>
+                  <li>
+                    <a href="#contact" class="nav-item link-item">contact</a>
+                  </li>
+                </ul>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </header>
+
+      <!--HOME SECTION-->
+      <section class="home-section align-items-center" id="home">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="home-text">
+              <p>Hello, I'm</p>
+              <h1>Dinesh Kumar</h1>
+              <h2>Front End Developer</h2>
+              <a href="#about" class="btn link-item">More About Me</a>
+            </div>
+            <div class="home-img">
+              <div class="img-box">
+                <img src="pics/photo.jpg" alt="profile-img" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--ABOUT SECTION-->
+      <section class="about-section sec-padding" id="about">
+        <div class="container">
+          <div class="row">
+            <div class="section-title">
+              <h2>about me</h2>
+            </div>
+          </div>
+          <div class="row">
+            <div class="about-img">
+              <div class="img-box">
+                <img src="pics/photo.jpg" alt="about img" />
+              </div>
+            </div>
+            <div class="about-text">
+              <p>
+                I hold a Master's degree in Computer Applications (MCA) from
+                Measi Institute of Information Technology, where I honed my
+                skills in front-end development. My academic journey has
+                equipped me with a strong foundation in creating engaging and
+                user-friendly web interfaces.
+              </p>
+              <h3>skills</h3>
+              <div class="skills">
+                <div class="skill-item">html</div>
+                <div class="skill-item">css</div>
+                <div class="skill-item">javascript</div>
+                <div class="skill-item">Bootstrap</div>
+                <div class="skill-item">angular (Basic)</div>
+                <div class="skill-item">Git</div>
+                <div class="skill-item">Github</div>
+              </div>
+
+              <div class="about-tabs">
+                <button
+                  type="button"
+                  class="tab-item active"
+                  data-target="#education"
+                >
+                  education
+                </button>
+                <button
+                  type="button"
+                  class="tab-item"
+                  data-target="#experience"
+                >
+                  experience
+                </button>
+              </div>
+              <!--EDUCATION START-->
+              <div class="tab-content active" id="education">
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <span class="date">10/2021 - 06/2023</span>
+                    <h4>
+                      Master of computer application -
+                      <span>Madras University</span>
+                    </h4>
+                    <p>
+                      Measi Institute of Information Technology, Royapettah,
+                      Chennai-600014
+                    </p>
+                  </div>
+                  <div class="timeline-item">
+                    <span class="date">06/2018 - 06/2021</span>
+                    <h4>
+                      bachelor of computer application -
+                      <span>Madras University</span>
+                    </h4>
+                    <p>
+                      Jaya College of Arts and Science, Thiruninravur,
+                      Thiruvallur-602024
+                    </p>
+                  </div>
+                  <div class="timeline-item">
+                    <span class="date">06/2016 - 03/2018</span>
+                    <h4>
+                      Higher Studies -
+                      <span>State Board</span>
+                    </h4>
+                    <p>
+                      Saint Peters Higher Secondary School, Royapuram,
+                      Chennai-600013
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!--EXPERIENCE STARTS-->
+              <div class="tab-content" id="experience">
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <span class="date">06/2025 - 12/2025 </span>
+                    <h4>
+                      Trainee RCM - <span>ecare India Pvt Ltd - </span
+                      ><span>Full-Time</span>
+                    </h4>
+
+                    <p>
+                      Handling analysis and resolution of insurance claim
+                      denials. Reviewed EOBs, identified denial reasons, and
+                      supported timely rework and resubmission of claims. Gained
+                      hands-on knowledge of US healthcare revenue cycle
+                      processes, payer guidelines, and denial management.
+                    </p>
+                  </div>
+
+                  <div class="timeline-item">
+                    <span class="date">08/2024 - 03/2025 </span>
+                    <h4>
+                      Front End Developer - <span>Global Trendz - </span
+                      ><span>Full-Time</span>
+                    </h4>
+
+                    <p>
+                      Working on real-time client projects. Strong in converting
+                      designs into responsive web pages using HTML, CSS,
+                      Bootstrap, and JavaScript basics. Committed to writing
+                      clean code and improving website performance and
+                      usability. Quick learner with a strong interest in
+                      building scalable and visually appealing web interfaces.
+                    </p>
+                  </div>
+
+                  <div class="timeline-item">
+                    <span class="date">03/2024 - 08/2024 </span>
+                    <h4>
+                      Full-stack Python - <span>Accord Info Matrix - </span
+                      ><span>Apprenticeship</span>
+                    </h4>
+
+                    <p>
+                      Successfully completed a comprehensive Python training
+                      program and Web Designing & Application Development at
+                      Accord Info Matrix. Gained hands-on experience in writing
+                      efficient code. Excited to apply these skills in
+                      real-world projects and continue my learning journey.
+                    </p>
+                  </div>
+
+                  <div class="timeline-item">
+                    <span class="date">02/2023 - 04/2023 </span>
+                    <h4>
+                      MEAN Stack Developer - <span>Softower - </span
+                      ><span>Internship</span>
+                    </h4>
+
+                    <p>
+                      During my academic tenure, I had the opportunity to apply
+                      my knowledge and expertise as a full-stack developer
+                      during a 3-month internship at Softower Private Limited.
+                      Throughout this experience, I contributed to the
+                      development of diverse projects, including an E-commerce
+                      website and a Front-end website. These projects not only
+                      allowed me to enhance my technical skills but also
+                      provided me with insights into crafting solutions that
+                      align with user needs and business objectives.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!--CV and Contact Details-->
+              <a
+                href="resume/Dinesh-Kumar's-Resume.pdf"
+                download
+                target="_blank"
+                class="btn"
+                >download cv</a
+              >
+              <a href="#contact" class="btn link-item">contact me</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--CONTACT STARTS-->
+      <section class="contact-section sec-padding" id="contact">
+        <div class="container">
+          <div class="row">
+            <div class="section-title">
+              <h2>contact me</h2>
+            </div>
+          </div>
+          <div class="row">
+            <div class="contact-form">
+              <form
+                action="https://formsubmit.co/dkworkings@gmail.com"
+                method="POST"
+              >
+                <div class="row">
+                  <div class="input-group">
+                    <input
+                      type="text"
+                      name="Name"
+                      placeholder="Name"
+                      class="input-control"
+                      required
+                    />
+                  </div>
+                  <div class="input-group">
+                    <input
+                      type="text"
+                      name="Email"
+                      placeholder="Email"
+                      class="input-control"
+                      required
+                    />
+                  </div>
+                  <div class="input-group">
+                    <input
+                      type="text"
+                      name="Subject"
+                      placeholder="Subject"
+                      class="input-control"
+                      required
+                    />
+                  </div>
+                  <div class="input-group">
+                    <textarea
+                      name="Message"
+                      placeholder="Message"
+                      class="input-control"
+                      required
+                    ></textarea>
+                  </div>
+                  <div class="submit-btn">
+                    <button type="submit" class="btn">send message</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+            <div class="contact-info">
+              <div class="contact-info-item">
+                <h3>Email</h3>
+                <p>dkworkings@gmail.com</p>
+              </div>
+              <div class="contact-info-item">
+                <h3>Phone</h3>
+                <p>91 86674 30698</p>
+              </div>
+              <div class="contact-info-item">
+                <h3>follow me</h3>
+                <div class="social-links">
+                  <a
+                    href="https://www.linkedin.com/in/dineshkumar028/"
+                    target="_blank"
+                    ><i class="fa fa-linkedin"></i
+                  ></a>
+                  <a href="https://twitter.com/Dinesh2810Kumar" target="_blank"
+                    ><i class="fa fa-twitter"></i
+                  ></a>
+                  <a
+                    href="https://www.instagram.com/dk_dinesh_28/"
+                    target="_blank"
+                    ><i class="fa fa-instagram"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
